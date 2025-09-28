@@ -1,0 +1,6 @@
+beautifulsoup4>=4.12.2
+ftfy>=6.1.1
+contractions>=0.1.73
+urlextract>=1.6.0
+phonenumbers>=8.13.12
+lxml>=4.9.3
